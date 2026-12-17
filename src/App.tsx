@@ -531,7 +531,10 @@ function HomePage() {
               <span>04</span>About me
             </p>
             <div className="about-photo">
-              <img src="/images/saara.JPG" alt="Portrait of Saara Luthra" />
+              <img
+                src={`${import.meta.env.BASE_URL}images/saara.JPG`}
+                alt="Portrait of Saara Luthra"
+              />
             </div>
           </div>
           <div className="about-content">
