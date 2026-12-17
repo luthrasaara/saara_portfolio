@@ -86,4 +86,4 @@ To run the portfolio locally:
 
 - **GitHub:** [@luthrasaara](https://github.com/luthrasaara)
 - **Email:** luthrasaara@gmail.com
-- **LinkedIn:** [saara-luthra(https://www.linkedin.com/in/saara-luthra/)]
+- **LinkedIn:** [saara-luthra](https://www.linkedin.com/in/saara-luthra/)
