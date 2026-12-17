@@ -869,16 +869,21 @@ function ResearchSection() {
 }
 
 
-const router = createBrowserRouter([
+const router = createBrowserRouter(
+  [
+    {
+      path: "/",
+      Component: PortfolioLayout,
+      children: [
+        { index: true, Component: HomePage },
+        { path: "research", loader: () => redirect("/#research") },
+      ],
+    },
+  ],
   {
-    path: "/",
-    Component: PortfolioLayout,
-    children: [
-      { index: true, Component: HomePage },
-      { path: "research", loader: () => redirect("/#research") },
-    ],
-  },
-]);
+    basename: "/saara_portfolio",
+  }
+);
 
 export default function App() {
   return <RouterProvider router={router} />;
