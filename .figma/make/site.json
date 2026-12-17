@@ -1,0 +1,10 @@
+{
+  "description": "A polished portfolio showcasing a CS and Statistics student’s AI/ML projects, experience, technical skills, and contact links for recruiters and collaborators.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
